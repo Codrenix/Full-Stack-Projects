@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ultimate Full Stack Projects — 750 Ideas (15 × 50)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Categories">
+      <div class="brand">
+        <!-- <div class="logo" aria-hidden="true"></div> -->
+        <img class="logo" src="Logo.jpg" alt="Codrenix">
+        <div>
+          <h1>Codrenix Full Stack Project <br>
+            750 Ideas</h1>
+          <div class="muted">Just Take a Screenshot And Dm to order on</div>
+          <a href="https://wa.me/919552477146">Whatsapp</a>
+      -   
+          <a href="https://www.instagram.com/codrenix">Instagram</a>
+        </div>
+      </div>
+
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search projects (title, tech, features)"/>
+        <div class="ctrl-row">
+          <button id="printBtn" class="btn">🖨 Print</button>
+          <button id="showAllBtn" class="btn">All</button>
+        </div>
+      </div>
+
+      <nav id="categories" class="catlist" aria-label="Project categories"></nav>
+    </aside>
+
+    <main class="main">
+      <div class="head">
+        <!-- <div class="pill" id="count">Loading…</div> -->
+        <div class="tip">Tip: Use Ctrl/Cmd+P to print current view</div>
+      </div>
+
+      <section id="intro" class="card">
+        <h2>Welcome</h2>
+        <p class="muted">Choose a category on the top. Each project shows Objective, Key Features, Technology Used, and Expected Outcome. Use search to filter. Click Print to export tidy PDF.</p>
+      </section>
+
+      <h2 id="catTitle" class="section-title" style="display:none"></h2>
+      <div id="grid" class="grid projects" aria-live="polite"></div>
+
+      <footer class="footer">© <span id="year"></span> Full Stack Project Catalog</footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
